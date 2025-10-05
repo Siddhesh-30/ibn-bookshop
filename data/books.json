@@ -1,0 +1,22 @@
+[
+  {
+    "isbn": "9780143127741",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "reviews": {}
+  },
+  {
+    "isbn": "9780307277671",
+    "title": "The Road",
+    "author": "Cormac McCarthy",
+    "reviews": {}
+  },
+  {
+    "isbn": "9780062315007",
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "reviews": {
+      "bob": "A timeless classic"
+    }
+  }
+]
